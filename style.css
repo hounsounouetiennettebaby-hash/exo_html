@@ -1,0 +1,69 @@
+.container{
+    width:400px;
+    height:600px;
+    background-color: black;
+    position: absolute;
+    margin-left: 35%;   
+    border-radius: 10px;
+}
+.header{
+    width:100%;
+    height:10%;
+    background-color: rgb(172, 121, 121);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius: 40%;;
+    margin-top: 10px;
+}
+#Ecran{
+    width: 90%;
+    height: 20%;
+    background-color: rgb(116, 107, 107);
+    margin-left: 5%;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.boutons{
+    margin-top: 15px;
+   display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:15px;
+}
+button{
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    border-decoration: none;
+    border: none;
+
+}
+.blanc{
+    background-color: rgb(133, 129, 129);
+};
+.blanc:hover{
+    background-color: white;
+}
+.orange{
+    background-color:orange;
+    color: white;
+}
+.orange:hover{
+    background-color: rgb(197, 130, 7);
+}
+.gris{
+    background-color: rgb(49, 48, 48);
+    color: white;
+}
+.gris:hover{
+    background-color: lightgray
+}
+#Chiffre0{
+   grid-column: span 2;
+    width: 80%;
+    border-radius: 50px;
+    text-align: left;
+    padding-left: 10px;
+}

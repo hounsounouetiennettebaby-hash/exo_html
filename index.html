@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h4>Calculatrice</h4>
+            </div>
+            <div id="Ecran">
+                </div>
+            <div class="boutons">
+                <button class="blanc" id="clear" >AC</button>
+                <button class="blanc">%</button>
+                <button class="blanc">/</button>
+                <button class="orange">*</button>
+                <button class="gris">7</button>
+                <button class="gris">8</button>
+                <button class="gris">9</button>
+                <button class="orange">-</button>
+                <button class="gris">4</button>
+                <button class="gris">5</button>
+                <button class="gris">6</button>
+                <button class="orange">+</button>
+                <button class="gris">1</button>
+                <button class="gris">2</button>
+                <button class="gris">3</button>
+                <button class="orange" id="egal">=</button>
+                <button class="gris" id="Chiffre0">0</button>
+                <button class="gris">.</button>
+        </div>
+    </div>
+            <script>
+                let ecran = document.getElementById("Ecran");
+                let buttons = document.querySelectorAll(".boutons button");
+                let egal=document.getElementById("egal");
+                let clear=document.getElementById("clear");
+                buttons.forEach(button => {
+                    button.addEventListener("click",function(){
+                        alert("Button "+button.innerText+" clicked");
+                        ecran.value += button.value;
+                    });
+                    egal.addEventListener("click",()=>{
+                        ecran.value=eval(ecran.value);
+                        console.debug(ecran.value);
+                        document.getElementById("Ecran").innerText = eval(ecran.value);
+                    });
+                });
+                clear.addEventListener("click",()=>{
+                    ecran.value="";
+
+                });
+            </script>;
+</body>
+</html>
